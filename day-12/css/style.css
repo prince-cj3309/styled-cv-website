@@ -1,0 +1,99 @@
+:root {
+    --primary-color: #1758b7;
+    --accent-color: #f4b942;
+    --dark-color: #0b2a6b;
+    --light-color: #f4f7fb;
+    --white-color: #ffffff;
+}
+
+body {
+    background-color: var(--light-color);
+    color: #1a1a1a;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+ h2 {
+    color: var(--dark-color);
+    font-family: "Poppins", sans-serif;
+    
+}
+caption{
+    color: var(--primary-color);
+    margin: 12px;
+    font-weight: 600;
+}
+
+a {
+   color: var(--primary-color);
+   text-decoration: none;
+}
+
+button{
+    background-color: var(--primary-color);
+    color: var(--white-color)
+}
+
+h1{
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    padding: 30px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.bb {
+    color: : var(var(--light-color));
+}
+
+.hero {
+    background-image: linear-gradient(
+        rgba(11, 42, 107, 0.6),
+        rgba(11, 42, 107, 0.6)
+    ), url(../images/hero.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.hero nav a {
+    color: var(--light-color);
+    
+}
+
+#main-title {
+    color: var(--light-color)
+}
+
+nav {
+  display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
